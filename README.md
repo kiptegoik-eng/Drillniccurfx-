@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+print("hello")
 <html>
 <head>
   <title>My First Web App</title>
